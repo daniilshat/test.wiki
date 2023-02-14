@@ -9,7 +9,9 @@ IntelliJ IDEA используют в таких крупных компания
 ### Windows
 1. Перейти по ссылки на [официальный сайт](https://www.jetbrains.com/ru-ru/idea/download/#section=mac) IntelliJ IDEA;
 2. Выбрать платформу Windows и нажать на кнопку «Скачать» в разделе Community Edition;
-![]()
+
+![](https://raw.githubusercontent.com/daniilshat/test/main/pic-1.png)
+
 3. После завершения загрузки запустить скачанный установщик;
 4. В окне установщика поставить галочку в пункте Update PATH variable;
 5. Завершить установку и перезагрузить компьютер.
@@ -18,7 +20,9 @@ IntelliJ IDEA используют в таких крупных компания
 ### macOS
 1. Перейти по ссылки на [официальный сайт](https://www.jetbrains.com/ru-ru/idea/download/#section=mac) IntelliJ IDEA;
 2. Выбрать платформу macOS, процессор, на базе которого работает компьютер (Intel или M1/M2) и нажать кнопку «Скачать» в разделе Community Edition;
-![]()
+
+![](https://raw.githubusercontent.com/daniilshat/test/main/pic-2.png)
+
 3. После завершения загрузки запустить скачанный файл;
 4. Пройти процесс установки.
 
@@ -28,7 +32,9 @@ IntelliJ IDEA используют в таких крупных компания
 #### Windows
 1. Перейти по [ссылке](https://www.jetbrains.com/toolbox-app/) на официальную страницу Jetbrains Toolbox;
 2. Выбрать в выпадающем списке платформу Windows и скачать файл;
-![]()
+
+![](https://raw.githubusercontent.com/daniilshat/test/main/pic-3.png)
+
 3. После завершения загрузки открыть файл и пройти процесс установки;
 4. Запустить Jetbrains Toolbox;
 5. В меню выбрать IntelliJ IDEA и нажать на кнопку «Установить»;
@@ -37,7 +43,9 @@ IntelliJ IDEA используют в таких крупных компания
 #### macOS
 1. Перейти по [ссылке](https://www.jetbrains.com/toolbox-app/) на официальную страницу Jetbrains Toolbox;
 2. Выбрать в выпадающем списке платформу macOS, процессор, на базе которого работает компьютер (Intel или M1/M2) и скачать файл;
-![]()
+
+![](https://raw.githubusercontent.com/daniilshat/test/main/pic-3.png)
+
 3. После завершения загрузки установить;
 4. Запустить Jetbrains Toolbox;
 5. В меню выбрать IntelliJ IDEA и нажать на кнопку «Установить».
