@@ -3,3 +3,4 @@
 1. [IntelliJ IDEA](https://github.com/daniilshat/test/wiki/IntelliJ-IDEA)
 2. [Gradle](https://github.com/daniilshat/test/wiki/Gradle)
 3. [Selenide](https://github.com/daniilshat/test/wiki/Selenide)
+4. [JUnit 5](https://github.com/daniilshat/test/wiki/JUnit-5)
