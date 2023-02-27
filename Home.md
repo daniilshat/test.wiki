@@ -5,3 +5,4 @@
 3. [Selenide](https://github.com/daniilshat/test/wiki/Selenide)
 4. [JUnit 5](https://github.com/daniilshat/test/wiki/JUnit-5)
 5. [Java](https://github.com/daniilshat/test/wiki/Java)
+6. [GitHub](https://github.com/daniilshat/test/wiki/GitHub)
