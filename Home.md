@@ -7,3 +7,4 @@
 5. [Java](https://github.com/daniilshat/test/wiki/Java)
 6. [GitHub](https://github.com/daniilshat/test/wiki/GitHub)
 7. [BrowserStack](https://github.com/daniilshat/test/wiki/BrowserStack)
+8. [Jenkins](https://github.com/daniilshat/test/wiki/Jenkins)
