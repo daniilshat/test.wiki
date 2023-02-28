@@ -10,3 +10,4 @@
 8. [Jenkins](https://github.com/daniilshat/test/wiki/Jenkins)
 9. [Allure Report](https://github.com/daniilshat/test/wiki/Allure-Report)
 10. [Jira](https://github.com/daniilshat/test/wiki/Jira)
+11. [Appium](https://github.com/daniilshat/test/wiki/Appium)
