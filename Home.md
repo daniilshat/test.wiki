@@ -12,3 +12,4 @@
 10. [Jira](https://github.com/daniilshat/test/wiki/Jira)
 11. [Appium](https://github.com/daniilshat/test/wiki/Appium)
 12. [REST Assured](https://github.com/daniilshat/test/wiki/REST-Assured)
+13. [Allure TestOps](https://github.com/daniilshat/test/wiki/Allure-TestOps)
