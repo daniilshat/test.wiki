@@ -15,3 +15,4 @@
 13. [Allure TestOps](https://github.com/daniilshat/test/wiki/Allure-TestOps)
 14. [Selenium](https://github.com/daniilshat/test/wiki/Selenium)
 15. [Selenoid](https://github.com/daniilshat/test/wiki/Selenoid)
+16. [Docker](https://github.com/daniilshat/test/wiki/Docker)
